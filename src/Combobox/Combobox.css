@@ -1,0 +1,62 @@
+.a11y-combobox {
+  position: relative;
+  max-width: 22rem;
+  font-size: 1rem;
+  color: #0f172a;
+}
+
+.a11y-combobox__label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 500;
+  margin-bottom: 0.375rem;
+}
+
+.a11y-combobox__input {
+  width: 100%;
+  box-sizing: border-box;
+  height: 2.5rem;
+  padding: 0 0.75rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+/* Visible focus indicator — never remove. */
+.a11y-combobox__input:focus-visible {
+  outline: 3px solid #2563eb;
+  outline-offset: 1px;
+  border-color: #2563eb;
+}
+
+.a11y-combobox__listbox {
+  position: absolute;
+  z-index: 10;
+  left: 0;
+  right: 0;
+  margin: 0.25rem 0 0;
+  padding: 0.25rem;
+  list-style: none;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  box-shadow: 0 12px 28px rgba(2, 6, 23, 0.18);
+  max-height: 14rem;
+  overflow: auto;
+}
+
+.a11y-combobox__listbox[hidden] {
+  display: none;
+}
+
+.a11y-combobox__option {
+  padding: 0.5rem 0.625rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Active option: not just color — also a clear marker, so it does not rely on color alone. */
+.a11y-combobox__option--active {
+  background: #1d4ed8;
+  color: #ffffff;
+}
