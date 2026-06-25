@@ -7,6 +7,13 @@ const config: StorybookConfig = {
     name: "@storybook/react-vite",
     options: {},
   },
+  core: { disableTelemetry: true },
+  // Chemins d'assets relatifs : le build statique fonctionne sur un sous-chemin
+  // de projet GitHub Pages (https://<user>.github.io/a11y-kit/).
+  viteFinal: async (viteConfig) => {
+    viteConfig.base = "./";
+    return viteConfig;
+  },
 };
 
 export default config;
